@@ -8,7 +8,7 @@ async function deploy() {
   try {
     // Step 1: Build the project
     console.log("Building the project...");
-    await exec("deno task build", { output: OutputMode.Capture });
+    await exec("deno task build");
 
     // Step 2: Create a new orphan branch (no commit history)
     console.log(`Creating new branch: ${branchName}`);
