@@ -24,7 +24,7 @@ function ResumeFunction() {
                             <span className="fuschia">return</span> {'{'}
                             <br />
                             <span className="yellow"> name:</span> <span> developer, </span> <br />
-                            <span className="yellow">role:</span> <span className="orange"> "FullStack", </span> <br />
+                            <span className="yellow">role:</span> <span className="orange"> "Software Engineer", </span> <br />
                             <span className="yellow">skills:</span>
                             <span> [ <span className="orange">"JS"</span>, <span className="orange"> "PHP"</span>,<span className="orange"> "React"</span>,<span className="orange"> "SQL"</span>] </span> <br />
                             &nbsp; {'}'};
