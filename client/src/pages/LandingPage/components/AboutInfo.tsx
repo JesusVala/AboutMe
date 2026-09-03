@@ -49,6 +49,10 @@ function AboutInfo() {
 
                             <span className="yellow"> Cloud:</span> [
                             <span className="orange"> "Azure (Basic Administration)" </span>,
+                            ]
+                            <br />
+
+                            <span className="yellow"> Frameworks:</span> [
                             <span className="orange"> "React.js" </span>,
                             <span className="orange"> "Vue.js" </span>
                             ]
