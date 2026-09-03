@@ -34,7 +34,7 @@ function Experience() {
                                 {'}'}
                                 <br /><br />
 {/* Bosch Experience */}
-                                <em className="grey"> //Bosch Experience (2022 - Present) </em> <br />
+                                <em className="grey"> //Bosch Experience (2022 - 2025) </em> <br />
                                 <em className="blue">function </em><em className="green">boschExperience</em>() {'{'} <br />
                                 <em className="blue">const </em><em className="yellow">details</em> = {'{'} <br />
                                 <em className="green">duration: </em><em className="orange">"2022 – Present",</em> <br />
