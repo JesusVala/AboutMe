@@ -11,7 +11,7 @@ function Education() {
         chips={["2015 – 2020", "ITESO"]}
       />
       <Cards>
-        <Card title="schema.sql" full>
+        <Card title="schema.sql" fold>
           <Code>
             <Comment>-- Education Schema</Comment>{"\n"}
             <Keyword>CREATE TABLE </Keyword><Name>Education </Name>({"\n"}
@@ -23,7 +23,7 @@ function Education() {
             );
           </Code>
         </Card>
-        <Card title="insert.sql">
+        <Card title="insert.sql" fold>
           <Code>
             <Comment>-- Insert Education Data</Comment>{"\n"}
             <Keyword>INSERT INTO </Keyword><Name>Education</Name> (degree, institution, duration, location){"\n"}

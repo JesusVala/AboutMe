@@ -11,7 +11,7 @@ function AboutInfo() {
         chips={["6+ years", "Full-Stack", "AI tooling", "Cloud"]}
       />
       <Cards>
-        <Card title="summary.md" full>
+        <Card title="summary.md">
           <Prose>
             <p>
               With over 6 years of experience as a <Accent>Software Engineer</Accent>, I’ve dedicated my career
@@ -31,13 +31,13 @@ function AboutInfo() {
             </p>
             <p>
               From stitching up security gaps across third-party packages to delivering board-worthy cloud optimizations that
-              protected user data, I proved that in high-impact engineering, I don't just save pins—I save execution time,
+              protected user data, I proved that in high-impact engineering, I don’t just save pins—I save execution time,
               server costs, and system security.
             </p>
           </Prose>
         </Card>
 
-        <Card title="toolkit.ts">
+        <Card title="toolkit.ts" fold="open">
           <Code>
             (<Prop>My toolkit</Prop>) <Keyword>{"=>"}</Keyword> {"{"}
             {"\n"}

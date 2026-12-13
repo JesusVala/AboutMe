@@ -11,7 +11,7 @@ function Experience() {
         chips={["2020 → present", "Guadalajara, Jalisco"]}
       />
       <Cards>
-        <Card title="pinterest.js" tag="current">
+        <Card title="pinterest.js" tag="current" fold="open">
           <Code>
             <Comment>// Pinterest (2025 - Present)</Comment>{"\n"}
             <Keyword>function </Keyword><Alert>pinterestExperience</Alert>() {"{"}{"\n"}
@@ -31,7 +31,7 @@ function Experience() {
             {"}"}
           </Code>
         </Card>
-        <Card title="bosch.js">
+        <Card title="bosch.js" fold>
           <Code>
             <Comment>// Bosch (2022 - 2025)</Comment>{"\n"}
             <Keyword>function </Keyword><Name>boschExperience</Name>() {"{"}{"\n"}
@@ -51,7 +51,7 @@ function Experience() {
             {"}"}
           </Code>
         </Card>
-        <Card title="lubtrac.js">
+        <Card title="lubtrac.js" fold>
           <Code>
             <Comment>// Lubtrac (2021 - 2022)</Comment>{"\n"}
             <Keyword>function </Keyword><Name>lubtracExperience</Name>() {"{"}{"\n"}
@@ -71,7 +71,7 @@ function Experience() {
             {"}"}
           </Code>
         </Card>
-        <Card title="agilgob.js">
+        <Card title="agilgob.js" fold>
           <Code>
             <Comment>// Agilgob (2020)</Comment>{"\n"}
             <Keyword>function </Keyword><Name>agilgobExperience</Name>() {"{"}{"\n"}

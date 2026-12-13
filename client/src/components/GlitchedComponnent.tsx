@@ -9,7 +9,7 @@ import { TextEvolutionAnimator } from "../utils/TextGlitchAnimator.tsx";
 function GlitchedComponnent(
   props: { children: ReactNode; duration?: number; className?: string },
 ) {
-  const { children, duration = 600, className } = props;
+  const { children, duration = 240, className } = props;
   const ref = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {

@@ -8,7 +8,7 @@ function NotFound() {
       <Hero
         file="page_not_found.md"
         title="404: page_not_found"
-        subtitle="Oops! It looks like you’ve stumbled into the void."
+        subtitle="This page doesn’t exist. Use the menu above or go back home."
         chips={["Full-Stack Developer", "can help"]}
       />
       <Cards>
@@ -30,7 +30,7 @@ function NotFound() {
             </p>
           </Prose>
           <Code>
-            <Link to="/">[about]</Link>{"\n"}
+            <Link to="/">[home]</Link>{"\n"}
             <Keyword>console</Keyword>.<Keyword>log</Keyword>(<Str>"Error: Page not found. But Jesus is on it! 🛠️"</Str>)
           </Code>
         </Card>

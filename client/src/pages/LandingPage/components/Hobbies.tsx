@@ -11,7 +11,7 @@ function Hobbies() {
         chips={["Martial Arts", "Gaming", "Tech Exploration"]}
       />
       <Cards>
-        <Card title="martial-arts.css">
+        <Card title="martial-arts.css" fold>
           <Code>
             <Comment>/* Martial Arts */</Comment>{"\n"}
             <Name>#martial-arts</Name> {"{"}{"\n"}
@@ -21,7 +21,7 @@ function Hobbies() {
             {"}"}
           </Code>
         </Card>
-        <Card title="gaming.css">
+        <Card title="gaming.css" fold>
           <Code>
             <Comment>/* Gaming */</Comment>{"\n"}
             <Name>#gamming</Name> {"{"}{"\n"}
@@ -31,7 +31,7 @@ function Hobbies() {
             {"}"}
           </Code>
         </Card>
-        <Card title="tech-exploration.css">
+        <Card title="tech-exploration.css" fold>
           <Code>
             <Comment>/* Tech Exploration */</Comment>{"\n"}
             <Name>#tech-exploration</Name> {"{"}{"\n"}
@@ -40,7 +40,7 @@ function Hobbies() {
             {"}"}
           </Code>
         </Card>
-        <Card title="summary.css">
+        <Card title="summary.css" fold>
           <Code>
             <Comment>/* Hobbies Summary */</Comment>{"\n"}
             <Name>.hobbies-summary::after</Name> {"{"}{"\n"}
