@@ -6,6 +6,7 @@ import RubberSegment from "../../../utils/RubberSegment.jsx";
 import { activeValueFor, LINKEDIN_URL, PAGES } from "../routes.ts";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { Bookmark01Icon, Linkedin01Icon, Upload01Icon } from "@hugeicons/core-free-icons";
+import { Keyword } from "../../../utils/Syntax.tsx";
 
 const MENU = [
   {
@@ -77,8 +78,8 @@ function ResumeFunction() {
           {["React", "PHP", "SQL", "JS"].map((t) => <li key={t}>{t}</li>)}
         </ul>
         <p className="profile__loop">
-          <em className="blue">learnNewTech</em>(); <em className="blue">buildProjects</em>();{" "}
-          <em className="blue">deploySolutions</em>();
+          <Keyword>learnNewTech</Keyword>(); <Keyword>buildProjects</Keyword>();{" "}
+          <Keyword>deploySolutions</Keyword>();
         </p>
         <dl className="profile__stats">
           <div><dt>Experience</dt><dd>6+ yrs</dd></div>

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import TiltedCard from "../../../utils/TiltedCard.jsx";
+import { Comment, Keyword, Name } from "../../../utils/Syntax.tsx";
 
 const LOREM =
   "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.";
@@ -50,7 +51,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       >
         <div className="proj-face">
           <div className="proj-face__bar"><span>projects/{project.id}</span><span>{host}</span></div>
-          <h3 className="proj-face__name"><span className="green">{project.id}:</span> {project.name}</h3>
+          <h3 className="proj-face__name"><Name>{project.id}:</Name> {project.name}</h3>
           <span className="proj-face__hint">▸ press Enter / click to read</span>
         </div>
       </TiltedCard>
@@ -64,9 +65,9 @@ function ProjectsLane() {
       <div className="pane__label"><span>projects.sh</span><span>{PROJECTS.length} item</span></div>
       <div className="projects">
         <div className="projects__intro">
-          <em className="grey">/* This section is new, so not much to see */</em>
+          <Comment>/* This section is new, so not much to see */</Comment>
           <br />
-          <em className="blue">$</em> ls ~/projects
+          <Keyword>$</Keyword> ls ~/projects
         </div>
         {PROJECTS.map((p, i) => <ProjectCard key={p.id} project={p} index={i} />)}
         <div className="proj-skeleton" aria-hidden="true">

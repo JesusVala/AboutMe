@@ -1,4 +1,5 @@
 import { Card, Cards, Hero, Page } from "./PageShell.tsx";
+import { Code, Comment, Keyword, Name, Prop, Str } from "../../../utils/Syntax.tsx";
 
 function Hobbies() {
   return (
@@ -11,44 +12,44 @@ function Hobbies() {
       />
       <Cards>
         <Card title="martial-arts.css">
-          <pre className="code">
-            <em className="grey">/* Martial Arts */</em>{"\n"}
-            <em className="green">#martial-arts</em> {"{"}{"\n"}
-            {"  "}<em className="yellow">disipline:</em> Taekwondo;{"\n"}
-            {"  "}<em className="yellow">belt-color:</em> <em className="orange">#</em><em className="blue">000000</em>;{"\n"}
-            {"  "}<em className="yellow">skills:</em> Discipline, Focus, Perseverance, Respect, Fitness;{"\n"}
+          <Code>
+            <Comment>/* Martial Arts */</Comment>{"\n"}
+            <Name>#martial-arts</Name> {"{"}{"\n"}
+            {"  "}<Prop>disipline:</Prop> Taekwondo;{"\n"}
+            {"  "}<Prop>belt-color:</Prop> <Str>#</Str><Keyword>000000</Keyword>;{"\n"}
+            {"  "}<Prop>skills:</Prop> Discipline, Focus, Perseverance, Respect, Fitness;{"\n"}
             {"}"}
-          </pre>
+          </Code>
         </Card>
         <Card title="gaming.css">
-          <pre className="code">
-            <em className="grey">/* Gaming */</em>{"\n"}
-            <em className="green">#gamming</em> {"{"}{"\n"}
-            {"  "}<em className="yellow">group-video-games:</em> <em className="orange">"Co-op adventures and competitive matches with friends"</em>;{"\n"}
-            {"  "}<em className="yellow">indie-solo-games:</em> <em className="orange">"Creative, story-driven indie games"</em>;{"\n"}
-            {"  "}<em className="yellow">board-games:</em> <em className="orange">"Strategy and social dynamics in tabletop games"</em>;{"\n"}
+          <Code>
+            <Comment>/* Gaming */</Comment>{"\n"}
+            <Name>#gamming</Name> {"{"}{"\n"}
+            {"  "}<Prop>group-video-games:</Prop> <Str>"Co-op adventures and competitive matches with friends"</Str>;{"\n"}
+            {"  "}<Prop>indie-solo-games:</Prop> <Str>"Creative, story-driven indie games"</Str>;{"\n"}
+            {"  "}<Prop>board-games:</Prop> <Str>"Strategy and social dynamics in tabletop games"</Str>;{"\n"}
             {"}"}
-          </pre>
+          </Code>
         </Card>
         <Card title="tech-exploration.css">
-          <pre className="code">
-            <em className="grey">/* Tech Exploration */</em>{"\n"}
-            <em className="green">#tech-exploration</em> {"{"}{"\n"}
-            {"  "}<em className="yellow">description:</em> <em className="orange">"Always experimenting with new technologies, frameworks, and gadgets"</em>;{"\n"}
-            {"  "}<em className="yellow">traits:</em> Curiosity, Innovation, Adaptability;{"\n"}
+          <Code>
+            <Comment>/* Tech Exploration */</Comment>{"\n"}
+            <Name>#tech-exploration</Name> {"{"}{"\n"}
+            {"  "}<Prop>description:</Prop> <Str>"Always experimenting with new technologies, frameworks, and gadgets"</Str>;{"\n"}
+            {"  "}<Prop>traits:</Prop> Curiosity, Innovation, Adaptability;{"\n"}
             {"}"}
-          </pre>
+          </Code>
         </Card>
         <Card title="summary.css">
-          <pre className="code">
-            <em className="grey">/* Hobbies Summary */</em>{"\n"}
-            <em className="green">.hobbies-summary::after</em> {"{"}{"\n"}
-            {"  "}<em className="yellow">content:</em> <em className="orange">"Martial Arts, Gaming, Tech Exploration - Always active and exploring!"</em>;{"\n"}
-            {"  "}<em className="yellow">display:</em> block;{"\n"}
-            {"  "}<em className="yellow">font-weight:</em> bold;{"\n"}
-            {"  "}<em className="yellow">margin-top:</em> 20px;{"\n"}
+          <Code>
+            <Comment>/* Hobbies Summary */</Comment>{"\n"}
+            <Name>.hobbies-summary::after</Name> {"{"}{"\n"}
+            {"  "}<Prop>content:</Prop> <Str>"Martial Arts, Gaming, Tech Exploration - Always active and exploring!"</Str>;{"\n"}
+            {"  "}<Prop>display:</Prop> block;{"\n"}
+            {"  "}<Prop>font-weight:</Prop> bold;{"\n"}
+            {"  "}<Prop>margin-top:</Prop> 20px;{"\n"}
             {"}"}
-          </pre>
+          </Code>
         </Card>
       </Cards>
     </Page>

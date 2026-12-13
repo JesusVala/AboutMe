@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Card, Cards, Hero, Page } from "./PageShell.tsx";
+import { Accent, Code, Keyword, Name, Prose, Str } from "../../../utils/Syntax.tsx";
 
 function NotFound() {
   return (
@@ -12,26 +13,26 @@ function NotFound() {
       />
       <Cards>
         <Card title="what-happened.log" tag="error" tone="warn">
-          <div className="prose">
-            <p>Don’t worry, I’m a <em className="blue">Full-Stack Developer</em>. I can help! Here’s what might have happened:</p>
+          <Prose>
+            <p>Don’t worry, I’m a <Keyword>Full-Stack Developer</Keyword>. I can help! Here’s what might have happened:</p>
             <p>
               - The page you’re looking for got lost in the cloud.<br />
               - A rogue semicolon broke the link.<br />
-              - The backend ate your <em className="blue">request</em> (<em className="green">it does that sometimes</em>).
+              - The backend ate your <Keyword>request</Keyword> (<Name>it does that sometimes</Name>).
             </p>
-          </div>
+          </Prose>
         </Card>
         <Card title="next-steps.sh">
-          <div className="prose">
+          <Prose>
             <p>
               While I debug this issue, why not check out my work? I build chatbots, web apps, and mobile solutions that
-              never return <em className="fuschia">404</em>.
+              never return <Accent>404</Accent>.
             </p>
-          </div>
-          <pre className="code">
-            <Link to="/" className="blue">[about]</Link>{"\n"}
-            <em className="blue">console</em>.<em className="blue">log</em>(<em className="orange">"Error: Page not found. But Jesus is on it! 🛠️"</em>)
-          </pre>
+          </Prose>
+          <Code>
+            <Link to="/">[about]</Link>{"\n"}
+            <Keyword>console</Keyword>.<Keyword>log</Keyword>(<Str>"Error: Page not found. But Jesus is on it! 🛠️"</Str>)
+          </Code>
         </Card>
       </Cards>
     </Page>

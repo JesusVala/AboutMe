@@ -1,4 +1,5 @@
 import { Card, Cards, Hero, Page } from "./PageShell.tsx";
+import { Accent, Alert, Code, Keyword, Prop, Prose, Str } from "../../../utils/Syntax.tsx";
 
 function AboutInfo() {
   return (
@@ -11,19 +12,19 @@ function AboutInfo() {
       />
       <Cards>
         <Card title="summary.md" full>
-          <div className="prose">
+          <Prose>
             <p>
-              With over 6 years of experience as a <em className="fuschia">Software Engineer</em>, I’ve dedicated my career
+              With over 6 years of experience as a <Accent>Software Engineer</Accent>, I’ve dedicated my career
               to crafting digital solutions that bridge creativity and functionality.
             </p>
             <p>Let’s collaborate and build something extraordinary.</p>
-          </div>
+          </Prose>
         </Card>
 
         <Card title="pinterest.log" tag="current">
-          <div className="prose">
+          <Prose>
             <p>
-              At <em className="red">Pinterest</em>, I helped scale the visual discovery engine by pinning down architecture
+              At <Alert>Pinterest</Alert>, I helped scale the visual discovery engine by pinning down architecture
               bottlenecks and weaving together resilient microservices, performant GraphQL APIs, and autonomous AI agents. On
               the client side, I implemented the React Compiler to craft a picture-perfect experience—focusing on the invisible
               details you can’t see but can deeply feel through lightning-fast load times.
@@ -33,43 +34,43 @@ function AboutInfo() {
               protected user data, I proved that in high-impact engineering, I don't just save pins—I save execution time,
               server costs, and system security.
             </p>
-          </div>
+          </Prose>
         </Card>
 
         <Card title="toolkit.ts">
-          <pre className="code">
-            (<em className="yellow">My toolkit</em>) <span className="blue">{"=>"}</span> {"{"}
+          <Code>
+            (<Prop>My toolkit</Prop>) <Keyword>{"=>"}</Keyword> {"{"}
             {"\n"}
-            <span className="yellow">  Frontend:</span> [<span className="orange">"JavaScript/Typescript"</span>, <span className="orange">"React.js"</span>, <span className="orange">"Vue.js"</span>]{"\n"}
-            <span className="yellow">  Backend:</span> [<span className="orange">"Laravel"</span>, <span className="orange">"PHP"</span>, <span className="orange">"Node.js"</span>]{"\n"}
-            <span className="yellow">  Databases:</span> [<span className="orange">"MySQL"</span>, <span className="orange">"PostgreSQL"</span>, <span className="orange">"MongoDB"</span>]{"\n"}
-            <span className="yellow">  Cloud:</span> [<span className="orange">"Azure (Basic Administration)"</span>]{"\n"}
-            <span className="yellow">  Frameworks:</span> [<span className="orange">"React.js"</span>, <span className="orange">"Vue.js"</span>]{"\n"}
-            <span className="yellow">  Tools:</span> [<span className="orange">"Git"</span>, <span className="orange">"REST APIs"</span>, <span className="orange">"CI/CD"</span>, <span className="orange">"Agile Methodologies"</span>, <span className="orange">"AI agent creation"</span>]{"\n"}
+            <Prop>  Frontend:</Prop> [<Str>"JavaScript/Typescript"</Str>, <Str>"React.js"</Str>, <Str>"Vue.js"</Str>]{"\n"}
+            <Prop>  Backend:</Prop> [<Str>"Laravel"</Str>, <Str>"PHP"</Str>, <Str>"Node.js"</Str>]{"\n"}
+            <Prop>  Databases:</Prop> [<Str>"MySQL"</Str>, <Str>"PostgreSQL"</Str>, <Str>"MongoDB"</Str>]{"\n"}
+            <Prop>  Cloud:</Prop> [<Str>"Azure (Basic Administration)"</Str>]{"\n"}
+            <Prop>  Frameworks:</Prop> [<Str>"React.js"</Str>, <Str>"Vue.js"</Str>]{"\n"}
+            <Prop>  Tools:</Prop> [<Str>"Git"</Str>, <Str>"REST APIs"</Str>, <Str>"CI/CD"</Str>, <Str>"Agile Methodologies"</Str>, <Str>"AI agent creation"</Str>]{"\n"}
             {"}"}
-          </pre>
+          </Code>
         </Card>
 
         <Card title="bosch.log">
-          <div className="prose">
+          <Prose>
             <p>
-              At <em className="blue">Bosch</em>, I’ve brought ideas to life by developing intuitive chatbot interfaces that
+              At <Keyword>Bosch</Keyword>, I’ve brought ideas to life by developing intuitive chatbot interfaces that
               streamline data interaction and automate processes. I’ve also built and maintained backend systems powered by AI
               to classify potential email threats, ensuring security and efficiency. My work extends to managing SQL databases,
               generating insightful reports, and optimizing Azure cloud applications to reduce costs and improve performance.
             </p>
-          </div>
+          </Prose>
         </Card>
 
         <Card title="lubtrac.log">
-          <div className="prose">
+          <Prose>
             <p>
-              During my time at <em className="blue">Lubtrac</em>, I led a distributed team to design and develop web and mobile
+              During my time at <Keyword>Lubtrac</Keyword>, I led a distributed team to design and develop web and mobile
               applications that transformed business operations. One of my proudest achievements was creating a mobile app for
               quotations that became so successful, it was sold as a standalone service. My ability to optimize critical business
               processes through technology has consistently delivered measurable results.
             </p>
-          </div>
+          </Prose>
         </Card>
       </Cards>
     </Page>
