@@ -1,99 +1,96 @@
-import GlitchedComponnent from "../../../components/GlitchedComponnent.tsx";
+import { Card, Cards, Hero, Page } from "./PageShell.tsx";
+import { Accent, Alert, Code, Comment, Keyword, Name, Prop, Str } from "../../../utils/Syntax.tsx";
 
 function Experience() {
-
-    return (
-        <div className="full md:half lg:screen-v-scroll flex row wrap relative">
-            <GlitchedComponnent>
-                <div className="full md:py">
-                    <header className="full noselect pl-1 svelte-11np3qp">
-                        <div className="px md:py">
-                            <div className="large title white svelte-11np3qp">Experience.js</div>
-                        </div>
-                    </header>
-                    <article className="pl-1 svelte-11np3qp">
-                        <div className="pad white flex col">
-                            <div className="mb tweak-1 svelte-11np3qp">
-{/* Pinterest Experience */}
-                                <em className="grey"> //Pinterest Experience (2025 - Present) </em> <br />
-                                <em className="blue">function </em><em className="red">pinterestExperience</em>() {'{'} <br />
-                                <em className="blue">const </em><em className="yellow">details</em> = {'{'} <br />
-                                <em className="green">duration: </em><em className="orange">"2025 – Present",</em> <br />
-                                <em className="green">location: </em><em className="orange">"Guadalajara, Jalisco",</em> <br />
-                                <em className="green">role: </em><em className="orange">"Software Developer II",</em> <br />
-                                <em className="green">achievements: </em>
-                                [<br />
-                                &nbsp;<em className="orange">"Led key software projects and managed technical planning."</em>,<br />
-                                &nbsp;<em className="orange">"Improved system architecture and delivered reliable solutions."</em>,<br />
-                                &nbsp;<em className="orange">"Debugged and resolved live production issues."</em>,<br />
-                                &nbsp;<em className="orange">"Created automated tests scripts to prevent recurring bugs."</em>,<br />
-                                &nbsp;<em className="orange">"Built AI internal tools to automate error fixing and boost efficiency."</em><br />
-                                &nbsp;]{'}'};
-                                <br />
-                                <em className="fuschia">return </em> <em className="blue">details</em>: <br />
-                                {'}'}
-                                <br /><br />
-{/* Bosch Experience */}
-                                <em className="grey"> //Bosch Experience (2022 - 2025) </em> <br />
-                                <em className="blue">function </em><em className="green">boschExperience</em>() {'{'} <br />
-                                <em className="blue">const </em><em className="yellow">details</em> = {'{'} <br />
-                                <em className="green">duration: </em><em className="orange">"2022 – Present",</em> <br />
-                                <em className="green">location: </em><em className="orange">"Guadalajara, Jalisco",</em> <br />
-                                <em className="green">role: </em><em className="orange">"Full-Stack Developer",</em> <br />
-                                <em className="green">achievements: </em>
-                                [<br />
-                                &nbsp;<em className="orange">"Developed chatbot interfaces for data interaction and process automation."</em>,<br />
-                                &nbsp;<em className="orange">"Implemented web-based solutions to improve internal workflows."</em>,<br />
-                                &nbsp;<em className="orange">"Maintained and enhanced a backend system using AI to classify email threats."</em>,<br />
-                                &nbsp;<em className="orange">"Managed multiple SQL databases and generated detailed reports."</em>,<br />
-                                &nbsp;<em className="orange">"Administered Azure cloud applications, optimizing resource costs."</em><br />
-                                &nbsp;]{'}'};
-                                <br />
-                                <em className="fuschia">return </em> <em className="blue">details</em>: <br />
-                                {'}'}
-                                <br /><br />
-{/* Lubtrac Experience */}
-                                <em className="grey"> //Lubtrac Experience (2021 - 2022) </em> <br />
-                                <em className="blue">function </em><em className="green">lubtracExperience</em>() {'{'} <br />
-                                <em className="blue">const </em><em className="yellow">details</em> = {'{'} <br />
-                                <em className="green">duration: </em><em className="orange">"2021 – 2022",</em> <br />
-                                <em className="green">location: </em><em className="orange">"Guadalajara, Jalisco",</em> <br />
-                                <em className="green">role: </em><em className="orange">"Full-Stack Developer",</em> <br />
-                                <em className="green">achievements: </em>
-                                [<br />
-                                &nbsp;<em className="orange">"Designed and developed web and mobile apps for business management."</em>,<br />
-                                &nbsp;<em className="orange">"Built a successful mobile app for quotations, later sold as a service."</em>,<br />
-                                &nbsp;<em className="orange">"Led a distributed team using Agile methodologies."</em>,<br />
-                                &nbsp;<em className="orange">"Optimized critical business processes through web platforms."</em>,<br />
-                                &nbsp;<em className="orange">"Created reports using SQL and NoSQL databases."</em><br />
-                                &nbsp;]{'}'};
-                                <br />
-                                <em className="fuschia">return </em> <em className="blue">details</em>: <br />
-                                {'}'}
-                                <br /><br />
-{/* AgilGob Experience */}
-                                <em className="grey"> //Agilgob Experience (2020) </em> <br />
-                                <em className="blue">function </em><em className="green">agilgobExperience</em>() {'{'} <br />
-                                <em className="blue">const </em><em className="yellow">details</em> = {'{'} <br />
-                                <em className="green">duration: </em><em className="orange">"2020",</em> <br />
-                                <em className="green">location: </em><em className="orange">"Guadalajara, Jalisco",</em> <br />
-                                <em className="green">role: </em><em className="orange">"Full-Stack Developer Jr",</em> <br />
-                                <em className="green">achievements: </em>
-                                [<br />
-                                &nbsp;<em className="orange">"Maintained government systems for seamless operations."</em>,<br />
-                                &nbsp;<em className="orange">"Developed new features to accommodate client use cases."</em><br />
-                                &nbsp;]{'}'};
-                                <br />
-                                <em className="fuschia">return </em> <em className="blue">details</em>: <br />
-                                {'}'}
-                            </div>
-                        </div>
-                        <div className="y-space"></div>
-                    </article>
-                </div>
-            </GlitchedComponnent>
-        </div>
-    );
+  return (
+    <Page>
+      <Hero
+        file="experience.js"
+        title="Experience"
+        subtitle="Four roles, one trajectory: from government systems to AI tooling."
+        chips={["2020 → present", "Guadalajara, Jalisco"]}
+      />
+      <Cards>
+        <Card title="pinterest.js" tag="current" fold="open">
+          <Code>
+            <Comment>// Pinterest (2025 - Present)</Comment>{"\n"}
+            <Keyword>function </Keyword><Alert>pinterestExperience</Alert>() {"{"}{"\n"}
+            <Keyword>  const </Keyword><Prop>details</Prop> = {"{"}{"\n"}
+            <Name>    duration: </Name><Str>"2025 – Present"</Str>,{"\n"}
+            <Name>    location: </Name><Str>"Guadalajara, Jalisco"</Str>,{"\n"}
+            <Name>    role: </Name><Str>"Software Developer II"</Str>,{"\n"}
+            <Name>    achievements: </Name>[{"\n"}
+              {"    "}<Str>"Led key software projects and managed technical planning."</Str>,{"\n"}
+              {"    "}<Str>"Improved system architecture and delivered reliable solutions."</Str>,{"\n"}
+              {"    "}<Str>"Debugged and resolved live production issues."</Str>,{"\n"}
+              {"    "}<Str>"Created automated tests scripts to prevent recurring bugs."</Str>,{"\n"}
+              {"    "}<Str>"Built AI internal tools to automate error fixing and boost efficiency."</Str>,{"\n"}
+            ]{"\n"}
+            {"}"};{"\n"}
+            <Accent>  return </Accent><Keyword>details</Keyword>;{"\n"}
+            {"}"}
+          </Code>
+        </Card>
+        <Card title="bosch.js" fold>
+          <Code>
+            <Comment>// Bosch (2022 - 2025)</Comment>{"\n"}
+            <Keyword>function </Keyword><Name>boschExperience</Name>() {"{"}{"\n"}
+            <Keyword>  const </Keyword><Prop>details</Prop> = {"{"}{"\n"}
+            <Name>    duration: </Name><Str>"2022 – 2025"</Str>,{"\n"}
+            <Name>    location: </Name><Str>"Guadalajara, Jalisco"</Str>,{"\n"}
+            <Name>    role: </Name><Str>"Full-Stack Developer"</Str>,{"\n"}
+            <Name>    achievements: </Name>[{"\n"}
+              {"    "}<Str>"Developed chatbot interfaces for data interaction and process automation."</Str>,{"\n"}
+              {"    "}<Str>"Implemented web-based solutions to improve internal workflows."</Str>,{"\n"}
+              {"    "}<Str>"Maintained and enhanced a backend system using AI to classify email threats."</Str>,{"\n"}
+              {"    "}<Str>"Managed multiple SQL databases and generated detailed reports."</Str>,{"\n"}
+              {"    "}<Str>"Administered Azure cloud applications, optimizing resource costs."</Str>,{"\n"}
+            ]{"\n"}
+            {"}"};{"\n"}
+            <Accent>  return </Accent><Keyword>details</Keyword>;{"\n"}
+            {"}"}
+          </Code>
+        </Card>
+        <Card title="lubtrac.js" fold>
+          <Code>
+            <Comment>// Lubtrac (2021 - 2022)</Comment>{"\n"}
+            <Keyword>function </Keyword><Name>lubtracExperience</Name>() {"{"}{"\n"}
+            <Keyword>  const </Keyword><Prop>details</Prop> = {"{"}{"\n"}
+            <Name>    duration: </Name><Str>"2021 – 2022"</Str>,{"\n"}
+            <Name>    location: </Name><Str>"Guadalajara, Jalisco"</Str>,{"\n"}
+            <Name>    role: </Name><Str>"Full-Stack Developer"</Str>,{"\n"}
+            <Name>    achievements: </Name>[{"\n"}
+              {"    "}<Str>"Designed and developed web and mobile apps for business management."</Str>,{"\n"}
+              {"    "}<Str>"Built a successful mobile app for quotations, later sold as a service."</Str>,{"\n"}
+              {"    "}<Str>"Led a distributed team using Agile methodologies."</Str>,{"\n"}
+              {"    "}<Str>"Optimized critical business processes through web platforms."</Str>,{"\n"}
+              {"    "}<Str>"Created reports using SQL and NoSQL databases."</Str>,{"\n"}
+            ]{"\n"}
+            {"}"};{"\n"}
+            <Accent>  return </Accent><Keyword>details</Keyword>;{"\n"}
+            {"}"}
+          </Code>
+        </Card>
+        <Card title="agilgob.js" fold>
+          <Code>
+            <Comment>// Agilgob (2020)</Comment>{"\n"}
+            <Keyword>function </Keyword><Name>agilgobExperience</Name>() {"{"}{"\n"}
+            <Keyword>  const </Keyword><Prop>details</Prop> = {"{"}{"\n"}
+            <Name>    duration: </Name><Str>"2020"</Str>,{"\n"}
+            <Name>    location: </Name><Str>"Guadalajara, Jalisco"</Str>,{"\n"}
+            <Name>    role: </Name><Str>"Full-Stack Developer Jr"</Str>,{"\n"}
+            <Name>    achievements: </Name>[{"\n"}
+              {"    "}<Str>"Maintained government systems for seamless operations."</Str>,{"\n"}
+              {"    "}<Str>"Developed new features to accommodate client use cases."</Str>,{"\n"}
+            ]{"\n"}
+            {"}"};{"\n"}
+            <Accent>  return </Accent><Keyword>details</Keyword>;{"\n"}
+            {"}"}
+          </Code>
+        </Card>
+      </Cards>
+    </Page>
+  );
 }
 
 export default Experience;
