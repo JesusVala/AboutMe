@@ -1,53 +1,48 @@
-import GlitchedComponnent from "../../../components/GlitchedComponnent.tsx";
+import { Card, Cards, Hero, Page } from "./PageShell.tsx";
 
 function Education() {
-
-    return (
-        <div className="full md:half lg:screen-v-scroll flex row wrap relative">
-            <GlitchedComponnent>
-                <div className="full md:py">
-                    <header className="full noselect pl-1 svelte-11np3qp">
-                        <div className="px md:py">
-                            <div className="large title white svelte-11np3qp">Education.sql</div>
-                        </div>
-                    </header>
-                    <article className="pl-1 svelte-11np3qp">
-                        <div className="pad white flex col">
-                            <div className="mb tweak-1 svelte-11np3qp">
-                                <em className="grey"> --Education Schema </em> <br />
-                                <em className="blue">CREATE TABLE </em><em className="green">Education </em>( <br />
-                                id <em className="blue">SERIAL PRIMARY KEY </em>, <br />
-                                degree <em className="blue">VARCHAR</em>(<em className="fuschia">255</em>)  <em className="blue">NOT NULL</em>, <br />
-
-                                institution <em className="blue">VARCHAR</em>(<em className="fuschia">255</em>)  <em className="blue">NOT NULL</em>, <br />
-                                duration <em className="blue">VARCHAR</em>(<em className="fuschia">50</em>)  <em className="blue">NOT NULL</em>, <br />
-                                location <em className="blue">VARCHAR</em>(<em className="fuschia">255</em>)  <em className="blue">NOT NULL</em> <br />
-                                );
-                                <br /><br />
-
-                                <em className="grey"> --Insert Education Data </em> <br />
-
-                                <em className="blue">INSERT INTO </em><em className="green">Education </em> (degree, institution, duration, location) <br />
-                                <em className="blue">VALUES </em>( <br />
-                                <em className="orange">'Computational Systems Engineering'</em>, <br />
-                                <em className="orange">'Instituto Tecnológico y de Estudios Superiores de Occidente (ITESO)'</em>, <br />
-                                <em className="orange">'2015 – 2020'</em>, <br />
-                                <em className="orange">'Guadalajara, Jalisco'</em> <br />
-                                );
-                                <br /><br />
-
-                                <em className="grey"> --Query Education Data </em> <br />
-                                <em className="blue">SELECT </em><em className="fuschia"> * </em><em className="blue"> FROM </em><em className="green"> Education </em>; <br />
-                                
-
-                            </div>
-                        </div>
-                        <div className="y-space"></div>
-                    </article>
-                </div>
-            </GlitchedComponnent>
-        </div>
-    );
+  return (
+    <Page>
+      <Hero
+        file="education.sql"
+        title="Education"
+        subtitle="Computational Systems Engineering — ITESO, Guadalajara."
+        chips={["2015 – 2020", "ITESO"]}
+      />
+      <Cards>
+        <Card title="schema.sql" full>
+          <pre className="code">
+            <em className="grey">-- Education Schema</em>{"\n"}
+            <em className="blue">CREATE TABLE </em><em className="green">Education </em>({"\n"}
+            {"  "}id <em className="blue">SERIAL PRIMARY KEY</em>,{"\n"}
+            {"  "}degree <em className="blue">VARCHAR</em>(<em className="fuschia">255</em>) <em className="blue">NOT NULL</em>,{"\n"}
+            {"  "}institution <em className="blue">VARCHAR</em>(<em className="fuschia">255</em>) <em className="blue">NOT NULL</em>,{"\n"}
+            {"  "}duration <em className="blue">VARCHAR</em>(<em className="fuschia">50</em>) <em className="blue">NOT NULL</em>,{"\n"}
+            {"  "}location <em className="blue">VARCHAR</em>(<em className="fuschia">255</em>) <em className="blue">NOT NULL</em>{"\n"}
+            );
+          </pre>
+        </Card>
+        <Card title="insert.sql">
+          <pre className="code">
+            <em className="grey">-- Insert Education Data</em>{"\n"}
+            <em className="blue">INSERT INTO </em><em className="green">Education</em> (degree, institution, duration, location){"\n"}
+            <em className="blue">VALUES </em>({"\n"}
+            {"  "}<em className="orange">'Computational Systems Engineering'</em>,{"\n"}
+            {"  "}<em className="orange">'Instituto Tecnológico y de Estudios Superiores de Occidente (ITESO)'</em>,{"\n"}
+            {"  "}<em className="orange">'2015 – 2020'</em>,{"\n"}
+            {"  "}<em className="orange">'Guadalajara, Jalisco'</em>{"\n"}
+            );
+          </pre>
+        </Card>
+        <Card title="query.sql" tag="1 row">
+          <pre className="code">
+            <em className="grey">-- Query Education Data</em>{"\n"}
+            <em className="blue">SELECT </em><em className="fuschia">*</em> <em className="blue">FROM </em><em className="green">Education</em>;
+          </pre>
+        </Card>
+      </Cards>
+    </Page>
+  );
 }
 
 export default Education;

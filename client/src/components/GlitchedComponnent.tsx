@@ -1,29 +1,37 @@
-import { JSXElementConstructor, ReactElement, ReactNode, ReactPortal, useEffect, useRef } from "react";
+import { ReactNode, useEffect, useRef } from "react";
 import { TextEvolutionAnimator } from "../utils/TextGlitchAnimator.tsx";
 
+/**
+ * Short decode/scramble reveal. Use ONLY on headings and status labels
+ * (never body copy). Skipped under prefers-reduced-motion and finished
+ * instantly on the first key press or click.
+ */
+function GlitchedComponnent(
+  props: { children: ReactNode; duration?: number; className?: string },
+) {
+  const { children, duration = 600, className } = props;
+  const ref = useRef<HTMLSpanElement>(null);
 
-function GlitchedComponnent(props: { children: ReactElement<any, string | JSXElementConstructor<any>> | Iterable<ReactNode> | ReactPortal | null | undefined }) {
-  const textRef = useRef(null);
-      useEffect(() => {
-          console.log('usseEffect')
-          if (textRef.current) {
-              console.log('in use effect in main')
-              const animator = new TextEvolutionAnimator(textRef.current);
-  
-              animator.initialize();
-              animator.start();
-  
-              return () => {
-  
-              }
-          }
-      }, [textRef])
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
 
-  return (
-    <div ref={textRef}>
-        {props.children}
-    </div>
-  );
+    const animator = new TextEvolutionAnimator(el);
+    animator.duration = duration;
+    animator.initialize();
+    animator.start();
+
+    const skip = () => animator.finalize();
+    globalThis.addEventListener("keydown", skip, { once: true });
+    globalThis.addEventListener("pointerdown", skip, { once: true });
+    return () => {
+      globalThis.removeEventListener("keydown", skip);
+      globalThis.removeEventListener("pointerdown", skip);
+      animator.finalize();
+    };
+  }, [duration]);
+
+  return <span ref={ref} className={className}>{children}</span>;
 }
 
 export default GlitchedComponnent;
