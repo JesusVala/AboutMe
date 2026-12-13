@@ -3,7 +3,7 @@ export const DEMO_URL = "https://jesusvala.github.io/resumegame/";
 
 /** Single source of truth for the pill nav, landing tiles, breadcrumb and command bar. */
 export const PAGES = [
-  { path: "/", cmd: "home", label: "home", blurb: "Start here" },
+  { path: "/", cmd: "home", label: "pond", blurb: "Start here" },
   { path: "/about", cmd: "about", label: "about", blurb: "Who I am and what I use" },
   { path: "/experience", cmd: "experience", label: "experience", blurb: "Four roles, 2020 to today" },
   { path: "/education", cmd: "education", label: "education", blurb: "Systems Engineering, ITESO" },

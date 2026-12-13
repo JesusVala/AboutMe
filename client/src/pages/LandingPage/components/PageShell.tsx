@@ -50,7 +50,7 @@ export function Card(
       intensity={0.1}
       spotlightSize={260}
       flare={false}
-      style={{ "--spotlight-card-surface": "var(--surface)", "--spotlight-card-border": "var(--line)", "--spotlight-card-shadow": "none" }}
+      style={{ "--spotlight-card-surface": "var(--surface-glass)", "--spotlight-card-border": "var(--line)", "--spotlight-card-shadow": "none" }}
     >
       {fold
         ? (

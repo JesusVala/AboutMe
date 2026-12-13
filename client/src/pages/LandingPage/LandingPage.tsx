@@ -2,6 +2,7 @@ import "../../styles/css/landing.css";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { lazy, Suspense } from "react";
 import TabBar from "./components/TabBar.tsx";
+import Pond from "../../components/Pond.tsx";
 import CommandBar from "./components/CommandBar.tsx";
 import PageSkeleton from "../../utils/PageSkeleton.tsx";
 
@@ -15,6 +16,7 @@ function LandingPage() {
   return (
     <BrowserRouter>
       <div className="shell">
+        <Pond />
         <a className="skip" href="#main">Skip to content</a>
         <TabBar />
         <main id="main" className="stage">

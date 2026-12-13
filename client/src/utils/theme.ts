@@ -7,7 +7,7 @@ let current: Theme = localStorage.getItem("theme") === "light" ? "light" : "dark
 const apply = () => {
   document.body.classList.toggle("light", current === "light");
   document.documentElement.style.colorScheme = current; // scrollbars and native controls
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", current === "light" ? "#f6f7f9" : "#0b0e14");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", current === "light" ? "#f4f5f8" : "#121214");
 };
 apply();
 
