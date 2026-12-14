@@ -5,7 +5,7 @@ import AboutInfo from "./AboutInfo.tsx";
 import Experience from "./Experience.tsx";
 import Education from "./Education.tsx";
 import Hobbies from "./Hobbies.tsx";
-import { LINKEDIN_URL, PAGES } from "../routes.ts";
+import { PAGES } from "../routes.ts";
 
 const SECTIONS = [
   { id: "about", Body: AboutInfo },
@@ -42,11 +42,8 @@ function Home() {
           <p className="bio__lead">Software engineer for quiet, fast things.</p>
           <p className="bio__text">
             React front ends, GraphQL APIs and <Link to="/about">AI agents</Link>. Six years across{" "}
-            <Link to="/experience">Pinterest, Bosch and Lubtrac</Link>.<br />
-            Made slowly, in Guadalajara, for a few good teams.
-          </p>
-          <p className="bio__links">
-            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">linkedin</a> / <Link to="/work">work</Link> / <Link to="/contactme">contact</Link>
+            <Link to="/experience">Pinterest, Bosch and Lubtrac</Link>.<span className="bio__extra"><br />
+            Made slowly, in Guadalajara, for a few good teams.</span>
           </p>
         </div>
         <PondHud />

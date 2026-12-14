@@ -134,12 +134,33 @@ button, a, input { touch-action: manipulation; }
 .themebtn { flex: none; padding: 6px 10px; border: 0; background: none; color: var(--accent); font-size: 17px; cursor: pointer; }
 .themebtn:hover { color: var(--text); }
 
-@media (max-width: 760px) { .topbar { padding: 14px 12px; } .badge { width: 38px; height: 38px; font-size: 17px; } }
+@media (max-width: 760px) {
+    .topbar { padding: 10px 12px; gap: 8px; }
+    .badge { width: 36px; height: 36px; font-size: 16px; }
+    .topbar__nav { gap: 0; font-size: 13px; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent); }
+    .topbar__nav::-webkit-scrollbar { display: none; }
+    .navlink { padding: 6px 8px; }
+    .themebtn { padding: 6px 8px; }
+}
 
 /* ---------- stage ---------- */
 .stage:has(.home) { max-width: none; padding: 0 0 200px; }
 .stage { max-width: 760px; margin: 0 auto; padding: 48px 24px 200px; }
-@media (max-width: 600px) { .stage { padding: 24px 16px 240px; } .stage:has(.home) { padding: 0 0 240px; } .spotlight-card.card { padding: 20px; } }
+@media (max-width: 600px) {
+    html, body { font-size: 16px; }
+    .stage { padding: 16px 16px 150px; } .stage:has(.home) { padding: 0 0 150px; }
+    .spotlight-card.card { padding: 16px; }
+    .page { gap: 32px; }
+    .cards { gap: 14px; }
+    .hero__sub { font-size: 17px; margin-top: 14px; }
+    .hero__chips { margin-top: 18px; }
+    .card__title { font-size: 22px; }
+    .prose { font-size: 16px; }
+    .code { font-size: 12.5px; line-height: 1.7; }
+    .card__label, .chip, .chipbtn, kbd { font-size: 13px; }
+    .demo__frame { height: calc(100svh - 190px); min-height: 360px; border-radius: 12px; }
+    .projgrid { gap: 24px; }
+}
 .page { display: flex; flex-direction: column; gap: 56px; }
 .cards { display: flex; flex-direction: column; gap: 20px; }
 
@@ -293,11 +314,14 @@ kbd {
 .cmdbar__input::placeholder { color: var(--muted); }
 .cmdbar__chips { display: flex; gap: 6px; }
 @media (max-width: 700px) {
+    .cmdbar { bottom: max(10px, env(safe-area-inset-bottom)); width: calc(100% - 20px); font-size: 13px; }
     .cmdbar kbd { display: none; }
-    .cmdbar__box { flex-wrap: wrap; border-radius: 20px; padding: 8px 12px 10px 16px; }
+    .cmdbar__log { max-height: 26vh; padding: 10px 14px; }
+    .cmdbar__box { flex-wrap: wrap; gap: 6px; border-radius: 18px; padding: 6px 10px 8px 14px; }
     .cmdbar__input { flex-basis: 60%; }
-    .cmdbar__chips { order: 3; width: 100%; overflow-x: auto; padding-bottom: 2px; }
-    .chipbtn { flex: none; }
+    .cmdbar__chips { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent); }
+    .cmdbar__chips::-webkit-scrollbar { display: none; }
+    .cmdbar .chipbtn { flex: none; min-height: 34px; padding: 2px 12px; }
 }
 @media (pointer: coarse) { .chipbtn, .navlink, .themebtn, .hud__btn, .btn { min-height: 44px; display: inline-flex; align-items: center; } }
 
@@ -343,11 +367,17 @@ body.reading .pond { opacity: 0.28; }
 .hero__title--sec { font-size: clamp(32px, 5vw, 48px); }
 .home .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); align-items: start; }
 @media (max-width: 759px) {
-    .pondhero { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr auto auto; padding: 8px 16px 176px; min-height: calc(100svh - 64px); }
-    .poem { grid-area: 1 / 1; }
-    .bio { grid-area: 2 / 1; justify-self: end; }
-    .hud { grid-area: 4 / 1; }
-    .wordmark { grid-area: 5 / 1; }
+    .pondhero { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto auto; padding: 8px 16px 176px; min-height: calc(100svh - 64px); }
+    .pondhero { padding-bottom: 150px; gap: 16px; }
+    .poem, .bio__extra, .cmdbar__chips { display: none; }
+    .bio { grid-area: 1 / 1; }
+    .bio { justify-self: end; }
+    .bio__text, .bio__links { font-size: 14px; line-height: 1.65; }
+    .poem, .bio { text-shadow: 0 0 10px var(--bg), 0 0 4px var(--bg); }
+    .wordmark { font-size: clamp(64px, 22vw, 120px); }
+    .content { gap: 64px; padding: 48px 16px 0; }
+    .hud { grid-area: 3 / 1; }
+    .wordmark { grid-area: 4 / 1; }
 }
 
 .btn {
