@@ -1,0 +1,58 @@
+{
+  "hash": "37303944",
+  "configHash": "ae77d1ac",
+  "lockfileHash": "e3b0c442",
+  "browserHash": "975c4056",
+  "optimized": {
+    "react/jsx-runtime": {
+      "src": "../../../node_modules/.deno/react@18.3.1/node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "fd0398bf",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../../node_modules/.deno/react@18.3.1/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "5f9c4cf6",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../../node_modules/.deno/react-dom@18.3.1/node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "87316856",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../../node_modules/.deno/react@18.3.1/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "479b7b30",
+      "needsInterop": true
+    },
+    "ascii-reveal": {
+      "src": "../../../node_modules/.deno/ascii-reveal@0.3.0/node_modules/ascii-reveal/dist/index.js",
+      "file": "ascii-reveal.js",
+      "fileHash": "4ec4f5bd",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../../node_modules/.deno/react-dom@18.3.1/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "a796ad62",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../../node_modules/.deno/react-router-dom@7.3.0/node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "6a4db7ec",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-RF42K4FH": {
+      "file": "chunk-RF42K4FH.js"
+    },
+    "chunk-NUR6CDWD": {
+      "file": "chunk-NUR6CDWD.js"
+    }
+  }
+}
