@@ -10,7 +10,7 @@ const placeholder = (hue: number) =>
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${hue} 60% 22%)"/><stop offset="1" stop-color="hsl(${hue + 40} 70% 8%)"/></linearGradient></defs><rect width="480" height="300" fill="url(#g)"/><g fill="hsl(${hue} 90% 65%)" opacity=".85"><rect x="140" y="125" width="200" height="80" rx="40"/></g><g fill="#0b0e14"><rect x="172" y="155" width="36" height="10"/><rect x="185" y="142" width="10" height="36"/><circle cx="286" cy="150" r="9"/><circle cx="312" cy="170" r="9"/></g><text x="240" y="250" fill="#f3f4f6" opacity=".6" font-family="monospace" font-size="16" text-anchor="middle">GAME IMAGE PLACEHOLDER</text></svg>`,
   );
 
-const ART = Object.fromEntries(PROJECTS.map((p) => [p.id, placeholder(p.hue)]));
+const ART = Object.fromEntries(PROJECTS.map((p) => [p.id, "image" in p ? p.image : placeholder(p.hue)]));
 
 function ProjectCard({ p, index }: { p: (typeof PROJECTS)[number]; index: number }) {
   const [flipped, setFlipped] = useState(false);
@@ -20,7 +20,7 @@ function ProjectCard({ p, index }: { p: (typeof PROJECTS)[number]; index: number
     <div className="projcell">
     <TiltedCard
       imageSrc={ART[p.id]}
-      altText={`${p.name} cover (placeholder)`}
+      altText={`${p.name} cover`}
       captionText={p.name}
       containerWidth="100%"
       containerHeight="280px"

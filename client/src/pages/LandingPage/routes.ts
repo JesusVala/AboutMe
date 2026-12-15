@@ -23,15 +23,24 @@ export const PROJECTS = [
   },
   {
     id: "experiment-1",
+    image: "/projects/experiment-1.jpg",
     name: "Merchali · Ring",
     hue: 35,
     blurb: "Interactive ring configurator experiment, built with React.",
   },
   {
     id: "experiment-2",
+    image: "/projects/experiment-2.jpg",
     name: "Merchali · 3D Hero",
     hue: 200,
     blurb: "A 3D product hero with Three.js: colourways, hotspots, engraving.",
+  },
+  {
+    id: "cv",
+    image: "/projects/cv.jpg",
+    name: "Valeria · CV",
+    hue: 260,
+    blurb: "A psychologist's personal CV site, built with React.",
   },
 ] as const;
 
